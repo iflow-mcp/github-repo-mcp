@@ -1,5 +1,5 @@
 {
-  "name": "github-repo-mcp",
+  "name": "@iflow-mcp/github-repo-mcp",
   "version": "1.0.1",
   "description": "MCP server for fetching GitHub repository code",
   "main": "dist/index.js",
